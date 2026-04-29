@@ -29,7 +29,7 @@
 
 ###
 
-<p align="left">Hi, I'm Ayşe Zehra. I am 4th grade Software Engineering and 42 Türkiye student.<br><br><br>- 🔭 I’m currently working on my graduation project and learning .NET and improving my backend development skills.<br><br>- 👯 I’m looking to collaborate on student projects, open-source contributions, and backend-focused applications.<br><br>- 🤔 I’m looking for help with best practices in .NET development and software architecture.<br><br>- 💬 Ask me about software engineering and my experiences at 42 Türkiye.</p>
+<p align="left">Hi, I'm Ayşe Zehra. I am 4th grade Software Engineering and 42 Türkiye student.<br><br></p>
 
 ###
 
