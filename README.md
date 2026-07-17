@@ -1,8 +1,4 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
-
-###
+<h1 align="center">hey there 👋</h1>
 
 <div align="center">
   <a href="www.linkedin.com/in/ayşe-zehra-a-b95582275" target="_blank">
@@ -21,15 +17,11 @@
 
 ###
 
-<h1 align="center">hey there 👋</h1>
-
-###
-
 <h3 align="left">👩‍💻  About Me</h3>
 
 ###
 
-<p align="left">Hi, I'm Ayşe Zehra. I am 4th grade Software Engineering and 42 Türkiye student.<br><br></p>
+<p align="left">Hi, I am a Software Engineer and 42 Istanbul student.<br><br></p>
 
 ###
 
